@@ -7,19 +7,19 @@ Most of what I make are things I use every day.
 
 | Project                                                  | Description                                                                                                                                                  |
 | -------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [**seer**](https://github.com/ArnoldVanN/seer)           | Highly available, self-hosted status pages and uptime monitoring. Stateless replicas, Postgres for state. [Docs](https://seer.arnovannieuwenhuyzen.com/docs) |
+| [**argus**](https://github.com/ArnoldVanN/argus)           | Highly available, self-hosted status pages and uptime monitoring. Stateless replicas, Postgres for state. [Docs](https://argus.arguscloud.app/docs) |
 | [**monotrack**](https://github.com/ArnoldVanN/monotrack) | Versions, tags and writes changelogs for only the monorepo projects that actually changed. Runs as a GitHub Action or CLI.                                   |
 | [**home-ops**](https://github.com/ArnoldVanN/home-ops)   | GitOps config for my cluster, managed with Flux.                                                                                                             |
 | [**dotfiles**](https://github.com/ArnoldVanN/dotfiles)   | My editor and shell setup.                                                                                                                                   |
 
 #### Live from home-ops
 
-These badges come from [Seer](https://github.com/ArnoldVanN/seer), which runs on my cluster and monitors itself.
+These badges come from [Argus](https://github.com/ArnoldVanN/argus), which runs on my cluster and monitors itself.
 
 |                                                              | Status                                                                                                                                                                         | Uptime (30d)                                                                                                                                                                                    |
 | ------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [arnovannieuwenhuyzen.com](https://arnovannieuwenhuyzen.com) | [![status](https://status.arnovannieuwenhuyzen.com/badge/arnovannieuwenhuyzen-com?label=status)](https://status.arnovannieuwenhuyzen.com/e/arnovannieuwenhuyzen-com)           | [![uptime](https://status.arnovannieuwenhuyzen.com/badge/arnovannieuwenhuyzen-com/uptime?range=30d&label=uptime)](https://status.arnovannieuwenhuyzen.com/e/arnovannieuwenhuyzen-com)           |
-| [seer docs](https://seer.arnovannieuwenhuyzen.com/docs)      | [![status](https://status.arnovannieuwenhuyzen.com/badge/seer-arnovannieuwenhuyzen-com?label=status)](https://status.arnovannieuwenhuyzen.com/e/seer-arnovannieuwenhuyzen-com) | [![uptime](https://status.arnovannieuwenhuyzen.com/badge/seer-arnovannieuwenhuyzen-com/uptime?range=30d&label=uptime)](https://status.arnovannieuwenhuyzen.com/e/seer-arnovannieuwenhuyzen-com) |
+| [argus docs](https://argus.arguscloud.app/docs)      | [![status](https://status.arnovannieuwenhuyzen.com/badge/argus-arnovannieuwenhuyzen-com?label=status)](https://status.arnovannieuwenhuyzen.com/e/argus-arnovannieuwenhuyzen-com) | [![uptime](https://status.arnovannieuwenhuyzen.com/badge/argus-arnovannieuwenhuyzen-com/uptime?range=30d&label=uptime)](https://status.arnovannieuwenhuyzen.com/e/argus-arnovannieuwenhuyzen-com) |
 | [greetvandewynckele.com](https://greetvandewynckele.com)     | [![status](https://status.arnovannieuwenhuyzen.com/badge/greetvandewynckele-com?label=status)](https://status.arnovannieuwenhuyzen.com/e/greetvandewynckele-com)               | [![uptime](https://status.arnovannieuwenhuyzen.com/badge/greetvandewynckele-com/uptime?range=30d&label=uptime)](https://status.arnovannieuwenhuyzen.com/e/greetvandewynckele-com)               |
 
 Full status page: [status.arnovannieuwenhuyzen.com](https://status.arnovannieuwenhuyzen.com)
